@@ -12,9 +12,11 @@ Steps:
 + Run command line, type: cd nanonet
 + Create a new topology: leafpad example.ntfl
 + Setup the topology by save this network into example.ntfl
+`
     A B 1 02 100000
     A C 1 02 100000
     B C 1 02 100000
+`
 + Generate the topology: tools/ntfl2topo.sh example.ntfl Test > topos/example.py
 + Build the network: ./build topos/example.py Test
 
