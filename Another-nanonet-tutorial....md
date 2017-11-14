@@ -24,8 +24,10 @@ This tutorial is based on [nanonet](http://segment-routing.org/index.php/Testing
 + Enter to node A:
     <br />`ip netns exec A bash`   <br />
 + Record the loopback interface (lo) ipv6 address of Node A and Node C: 
-    <br />`ip netns exec A ifconfig: inet6 addr: fc00:2:0:1::1/64 Scope:Global`<br />
-    `ip netns exec C ifconfig: inet6 addr: fc00:2:0:2::1/64 Scope:Global`<br />
+    <br />`ip netns exec A ifconfig`<br />
+    ` inet6 addr: fc00:2:0:1::1/64 Scope:Global`<br />
+    `ip netns exec C ifconfig`<br />
+    ` inet6 addr: fc00:2:0:2::1/64 Scope:Global`<br />
 
 + Ping the network from A to C:
     <br />`ip netns exec A ping6 -I fc00:2:0:1::1 fc00:2:0:2::1`<br />
