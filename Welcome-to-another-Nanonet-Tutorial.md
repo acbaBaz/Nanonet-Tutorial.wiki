@@ -13,9 +13,9 @@ Steps:
 + Create a new topology: leafpad example.ntfl
 + Setup the topology by save this network into example.ntfl
 `
-    A B 1 02 100000<br />    
-    A C 1 02 100000<br />
-    B C 1 02 100000<br />
+    A B 1 02 100000  <br />    
+    A C 1 02 100000  <br />
+    B C 1 02 100000  <br />
 `
 + Generate the topology: tools/ntfl2topo.sh example.ntfl Test > topos/example.py
 + Build the network: ./build topos/example.py Test
@@ -23,12 +23,12 @@ Steps:
 ## Test segment routing ipv6
 + Run the network as root:
 `
-    sudo su<br />   
-    sh Test.topo.sh<br />
+    sudo su  <br />      
+    sh Test.topo.sh  <br />  
 `
 + Enter to node A:
 `
-    ip netns exec A bash<br />
+    ip netns exec A bash   <br />  
 `
 + Record the loopback interface (lo) ipv6 address of Node A and Node C: 
 `
