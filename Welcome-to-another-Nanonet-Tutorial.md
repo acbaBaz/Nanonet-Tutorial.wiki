@@ -11,8 +11,8 @@ Steps:
 ## Building a network test:
 + Run command line, type: cd nanonet
 + Create a new topology: leafpad example.ntfl
-+ Setup the topology by save this network into example.ntfl  <br />   
-    `A B 1 02 100000`  <br />    
++ Setup the topology by save this network into example.ntfl
+    <br />`A B 1 02 100000`  <br />
     `A C 1 02 100000`  <br />
     `B C 1 02 100000`  <br />
 
