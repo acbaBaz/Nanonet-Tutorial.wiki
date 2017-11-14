@@ -1,12 +1,10 @@
-Setup and try Nanonet.
-
-Steps:
+This tutorial is based on [nanonet](http://segment-routing.org/index.php/Testing/Nanonet) and consist of following steps.
 1. Download the image
 2. Building a network test
 3. Test srv6
 
 ## Download the image:
-+ Download virtualbox image from [sr6-vbox](http://files.segment-routing.org/sr6-vbox.vdi.xz), its based on [segment-routing.org](http://segment-routing.org/index.php/Implementation/UsingTheVirtualMachine) with GUI interface
++ Download virtualbox image from [sr6-vbox](), its based on [segment-routing.org](http://segment-routing.org/index.php/Implementation/UsingTheVirtualMachine) with GUI interface
 
 ## Building a network test:
 + Run command line, type: `cd nanonet`
