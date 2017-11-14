@@ -13,9 +13,9 @@ Steps:
 + Create a new topology: leafpad example.ntfl
 + Setup the topology by save this network into example.ntfl
 `
-    A B 1 02 100000<br/>    
-    A C 1 02 100000<br/>
-    B C 1 02 100000<br/>
+    A B 1 02 100000<br />    
+    A C 1 02 100000<br />
+    B C 1 02 100000<br />
 `
 + Generate the topology: tools/ntfl2topo.sh example.ntfl Test > topos/example.py
 + Build the network: ./build topos/example.py Test
@@ -23,26 +23,26 @@ Steps:
 ## Test segment routing ipv6
 + Run the network as root:
 `
-    sudo su<br/>   
-    sh Test.topo.sh<br/>
+    sudo su<br />   
+    sh Test.topo.sh<br />
 `
 + Enter to node A:
 `
-    ip netns exec A bash<br/>
+    ip netns exec A bash<br />
 `
 + Record the loopback interface (lo) ipv6 address of Node A and Node C: 
 `
-    ip netns exec A ifconfig: inet6 addr: fc00:2:0:1::1/64 Scope:Global<br/>
-    ip netns exec C ifconfig: inet6 addr: fc00:2:0:2::1/64 Scope:Global<br/>
+    ip netns exec A ifconfig: inet6 addr: fc00:2:0:1::1/64 Scope:Global<br />
+    ip netns exec C ifconfig: inet6 addr: fc00:2:0:2::1/64 Scope:Global<br />
 `
 + Ping the network from A to C:
 `
-    ip netns exec A ping6 -I fc00:2:0:1::1 fc00:2:0:2::1<br/>
+    ip netns exec A ping6 -I fc00:2:0:1::1 fc00:2:0:2::1<br />
 `
 + Result:
 ` 
-   PING fc00:2:0:2::1(fc00:2:0:2::1) from fc00:2:0:1::1 : 56 data bytes<br/>
-    64 bytes from fc00:2:0:2::1: icmp_seq=1 ttl=64 time=4.12 ms<br/>
-    64 bytes from fc00:2:0:2::1: icmp_seq=2 ttl=64 time=4.12 ms<br/>
-    64 bytes from fc00:2:0:2::1: icmp_seq=3 ttl=64 time=4.23 ms<br/>
+   PING fc00:2:0:2::1(fc00:2:0:2::1) from fc00:2:0:1::1 : 56 data bytes<br />
+    64 bytes from fc00:2:0:2::1: icmp_seq=1 ttl=64 time=4.12 ms<br />
+    64 bytes from fc00:2:0:2::1: icmp_seq=2 ttl=64 time=4.12 ms<br />
+    64 bytes from fc00:2:0:2::1: icmp_seq=3 ttl=64 time=4.23 ms<br />
 `
