@@ -4,7 +4,7 @@ This tutorial is based on [nanonet](http://segment-routing.org/index.php/Testing
 3. Test srv6
 
 ## Download the image:
-+ Download virtualbox image from [sr6-vbox-GUI](http://www.mediafire.com/file/92xzo2v10dbxzc0/srv6_GUI.ova), its based on [segment-routing.org](http://segment-routing.org/index.php/Implementation/UsingTheVirtualMachine) with GUI interface
++ Download virtualbox image from [sr6-vbox-GUI](http://www.mediafire.com/file/bktud11p4nd07xb/sr6_vbox_gui.ova), its based on [segment-routing.org](http://segment-routing.org/index.php/Implementation/UsingTheVirtualMachine) with GUI interface
 
 ## Building a network test:
 + Run command line, type: `cd nanonet`
